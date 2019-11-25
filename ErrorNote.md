@@ -1,6 +1,6 @@
-Welcome to the Linux_ErrorNote wiki!
-
-Raspberry pi 3B 라즈비안 OS 에서 수동 IP 를 받았을 때, DNS 서버를 못 받아와서 apt-get 등이 안되는 문제 
+# Welcome to the Linux_ErrorNote wiki!
+## WIFI Error Note
+1. Raspberry pi 3B 라즈비안 OS 에서 수동 IP 를 받았을 때, DNS 서버를 못 받아와서 apt-get 등이 안되는 문제 
 
 우선 고정 IP 를 받아오는 것은 sudo nano /etc/dhcpcd.conf 에서
 interface wlan0
