@@ -11,3 +11,7 @@ static domain_name_servers=192.168.0.1 8.8.8.8 8.8.4.4
 static domain_name_servers 에서 뒤에 8.8.8.8 과 8.8.4.4 를 붙여주지 않았을 때  
 /etc/resolv.conf 안에 nameserver 에 8.8.8.8 과 8.8.4.4 가 매 부팅시 추가되지 않기 때문에 문제가 생긴다.  
 즉, 해결방법은 /etc/dhcpcd.conf 에 static domain_name_servers 를 잘 추가해 주면 된다.  
+
+### 2. root 계정 활성화 및 ssh 연결 방법
+1. `sudo passwd root` 로 비밀번호를 설정하며 root 계정을 활성화시킨다.
+2. `sudo vi /etc/ssh/sshd_config`  에 접속하여 `/Root`로 검색하면 `#PermitRootLogin ~~` 을 `PermitRootLogin yes #~~`로 바꿔준다.
