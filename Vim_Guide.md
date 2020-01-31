@@ -7,7 +7,7 @@
 * [Mark 사용법](md/mark.md)
 * [map과 abbreviate](md/map.md)
 * [여러 파일을 편집하기](md/multiple_files.md)
-* [.vimrc 설정 방법](/wiki/.vrmrc)
+* [.vimrc 설정 방법](https://github.com/pjh4859/Linux_Guide_Note/wiki/.vrmrc)
     * [플러그인 관리자 사용 방법](md/plugin_man.md)
     * 플러그인 소개
     * 플러그인 작성하는 방법
