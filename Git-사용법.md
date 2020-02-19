@@ -1,5 +1,6 @@
 # Git Manual Site
 https://git-scm.com/book/en/v2
+https://backlog.com/git-tutorial/kr/
 
 ## Git 명령어들
 ### `git status`
