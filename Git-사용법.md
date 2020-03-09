@@ -3,6 +3,8 @@ https://git-scm.com/book/en/v2 \
 https://backlog.com/git-tutorial/kr/
 
 ## Git 명령어들
+### `git init`
+로컬 저장소를 만든다. 로컬저장소는  `.git` 파일이다.
 ### `git status`
 .git 이 생성되어있는 디렉토리에서 현재 깃의 상태를 보여준다.
 ### `git add`
