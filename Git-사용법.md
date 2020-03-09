@@ -14,31 +14,32 @@ commit을 하기 전 해야하는 단계로 `git add *` 로 모든 파일을 추
 ### `git push`
 이 명령어는 commit 한 파일들을 원격 git에 업로드 동기화 하는 역할을 한다.
 ### `git branch`
-### git branch 브랜치의 생성
+#### git branch 브랜치의 생성
 신규 브랜치를 생성할 경우 -b 플래그를 사용하여 브랜치 생성이 가능합니다.\
 `git checkout -b branchName`   //   브랜치를 생성하고 동시에 이동함\
 `git branch`   //   로컬에 존재하는 로컬 브랜치 조회\
 `git branch -r`   //   로컬에 저장된 리모트 브랜치 조회\
 `git branch -a`   //   모든 브랜치 정보 조회\
 
-###리모트 브랜치 정보를 업데이트
+#### 리모트 브랜치 정보를 업데이트
 아래 방법으로 현재 로컬이 바라보고 있는 원격 저장소, 리모트 정보가 업데이트 되었을 경우 확인할 수 있습니다.\
 `git remote update`
 `git fetch --prune`
 
-### git 리모트에 위치한 브랜치(remote branch)를  삭제 방법
+#### git 리모트에 위치한 브랜치(remote branch)를  삭제 방법
  만약 브랜치명이 remote_branch라면 아래처럼 커맨드를 입력합니다.
 `git push origin --delete remote_branch`  //  저장된 리모트 브랜치 정보를 삭제함
 
 정상적으로 삭제되는 경우 아래처럼 나타납니다.
 - [deleted]       remote_branch
 
-### git 로컬 브랜치의 삭제방법
+#### git 로컬 브랜치의 삭제방법
 로컬에 위치한 브랜치를 삭제하는 경우 명령어입니다.\
 `git branch -D branchName`\
 명령은 단순히 브랜치를 만들고 삭제하는 것이 아니다. 아무런 옵션 없이 실행하면 브랜치의 목록을 보여준다. \
 `git branch -v` 명령을 실행하면 브랜치마다 마지막 커밋 메시지도 함께 보여준다.\
 원격 저장소의 branch 리스트를 확인하는 방법이 있다. `$ git branch -r` 옵션을 주면 원격 저장소의 branch 리스트를 볼 수 있고, `$ git branch -a` -a 옵션을 주면 로컬, 원격 모든 저장소의 branch 리스트를 볼 수 있다.
+
 ### `git checkout`
 브랜치를 전환할 때 쓰는 명령어.\
 만약 원격 저장소의 `feature/create-meeting branch`를 가져오고 싶다면, `$ git checkout -t origin/feature/create-meeting` 처럼 하면 된다.\
