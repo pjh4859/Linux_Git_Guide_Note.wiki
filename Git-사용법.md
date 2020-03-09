@@ -6,7 +6,7 @@ https://backlog.com/git-tutorial/kr/
 ### `git init`
 로컬 저장소를 만든다. 로컬저장소는  `.git` 파일이다.
 ### `git status`
-.git 이 생성되어있는 디렉토리에서 현재 깃의 상태를 보여준다.
+`.git` 이 생성되어있는 디렉토리에서 현재 깃의 상태를 보여준다.
 ### `git add`
 commit을 하기 전 해야하는 단계로 `git add *` 로 모든 파일을 추가할수있다.
 ### `git commit`
